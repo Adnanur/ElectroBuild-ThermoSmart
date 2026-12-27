@@ -4,4 +4,4 @@ An ESP-8266 based smart temperature monitoring and automatic control system.
 
 ## 🔽 Download Firmware
 
-[Download ElectroBuild ThermoSmart (.bin)](firmware/ElectroBuild-ThermoSmart.bin)
+[Download ThermoSmart_v1.0.bin](ElectroBuild-ThermoSmart/firmware/ThermoSmart_v1.0.bin)
